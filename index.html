@@ -4,74 +4,104 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            theme:{
+                extend:{
+                    colors: {
+                        bg: '#0D121C',
+                        surface: '#1C2333',
+                        footer: '#1E293B',
+                        accent: '#D6F98A',
+                        muted: '#8A93A6',
+                        'on-accent': '#0D121C',
+                        error :  '#FF6B6B'
+                    },
+                    fontFamily:{
+                        sans: ['Inter', 'sans-serif']
+                    },
+                    spacing: {
+                        gutter:'max(1.25rem, calc((100% - 72rem) / 2))'
+                    },
+                    backgroundImage:{
+                        glow: 'radial-gradient(60rem 40rem at 0 0, rgba(214, 249, 138, 0.14), transparent 70%)'
+                    }
+                }
+            }
+        };
+    </script>
 </head>
-<body>
-    <header id="home">
-        <a></a>
-        <nav>
-            <ul>
-                <li><a>Inicio</a></li>
-                <li><a>Nosotros</a></li>
-                <li><a>Servicios</a></li>
-                <li><a>Preguntas</a></li>
-                <li><a>Preguntas</a></li>
-                <li><a>Testimonios</a></li>
-                <li><a>Precios</a></li>
+<body class="bg-bg bg-flow bg-no-repeat font-sans text-white">
+    <a class="sr-only focus:not-sr-only" href="#main">Saltar al contenido principal</a>
+    <header id="home" class="flex flex wrap items-center justify-between px-gutter py-4">
+        <a class="text-3xl font-bold text-accent" href="#home"> Valhalla</a>
+        <input id="nav-toggle" class="peer sr-only" type="checkbox" aria-label="Abrir o cerrar el menu">
+        <label for="nav-toggle" class="cursor-pointer rounded-full bg-surface px-4 py-2 text-xl peer-focus-visible:ring-2 peer-focus-visible:ring-accent md:hidden">☰</label>
+        <nav class="hidden w-full peer-checked:block md:block md:w-auto" aria-label="Navegacion Principal">
+            <ul class="mt-4 flex flex-col gap-1 rounded-3xl bg-surface p-2 md:mt-0 md:flex-row md:gap-8 md:bg-transparent md:p-0">
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#home">Inicio</a></li>
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#about">Nosotros</a></li>
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#services">Servicios</a></li>
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#faq">Preguntas</a></li>
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#testimonials">Testimonios</a></li>
+                <li><a class="block px-4 py-3 text-sm font-medium hover:text-accent md:p-0" href="#pricing">Precios</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h1>Soluciones inteligentes para hacer crecer</h1>
-            <p>Auditamos tu codigo, detectamos riesgos antes de que lleguen a produccion y te ayudamos a lanzar software confibale</p>
-            <form>
-                <label></label>
-                <input>
-                <button>
+    <main id="main">
+        <section class="px-gutter pb-24 pt-16 text-center md:pb-36 md:pt-28" aria-labelledbdy="hero-title">
+            <h1 id="hero-title" class="mx.auto max-w-4xl text-4xxl font-bold leading-tight sm:text-5xl lg-text-7xl"><span class="block text-accent">Soluciones inteligentes para hacer crecer</span>tu negocio en linea.</h1>
+            <p class="mx-auto mt-6 max-w-xl text-muted sm:text-lg">Auditamos tu codigo, detectamos riesgos antes de que lleguen a produccion y te ayudamos a lanzar software confibale</p>
+            <form class="relative mx-auto mt-10 flex max-w-md flex-col gap-3 sm:block" aria-label="Suscripcion con tu correo">
+                <label class="sr-only" for="hero-email">Correo Electronico</label>
+                <input id="hero-email" class="h-14 w-full rounded-full border border-accent bg-transparent px-6 placeholder:text-muted invalid:border-error placeholder-shown:!border-accent sm:pr-40" type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+                <button class="h-14 rounded-full bg-accent px-6 font-semibold text-on-accent hover:bg-white sm:absolute sm:right-0 sm:top" type="submit">
                     Suscribirme
                 </button>
             </form>
         </section>
 
-        <section id="about">
+        <section id="about" class=" grid items-center gap-12 px-gutter py-20 md:grid-cols-2 md:gap-16 md:py-28" aria-labelledby="about-title">
             <header>
-                <p>Nosotros</p>
-                <h2>El mejor lugar para auditar tu software</h2>
-                <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                <p class="inline-block rounded-full bg-surface px-4 py-1 text-xs text-accent">Nosotros</p>
+                <h2 id="about-title" class="mt-4 text-3xl font-semibold leading-tight lg:text-5xl">El mejor lugar para auditar tu software</h2>
+                <p class="mt-5 max-w-lg text-muted">Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
                     vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
                     concretos para corregir.
                 </p>
-                <a href="#services">Conoce mas</a>
+                <a class="mt-8 inline-block rounded-full bg-accent px-6 py-3 font-semibold text-on-accent hover:bg-white" href="#services">Conoce mas</a>
             </header>
-            <img>
+            <img class="aspect-square w-full rounded-3xl object-cover" src="assets/img/about-developer.jpg" alt="Imagen de desarrollo" width="900" height="840" loading="lazy">
         </section>
 
-        <section id="services">
+        <section id="services" class="grid gap-12 px-gutter py-20 md:grid.cols-2 md:py-28" aria-labelledby="services-title">
             <header>
-                <p>Como funciona</p>
-                <h2>Acompañamos a equipos en toda Latinoamérica</h2>
-                <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                <p class="inline-block rounded-full bg-surface px-4 py-1 text-xs text-accent">Como funciona</p>
+                <h2 id="services-title" class="mt-4 text-3xl font-semibold leading-tight lg:text-5xl">Acompañamos a equipos en toda Latinoamérica</h2>
+                <p class="mt-5 max-w-lg text-muted">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
                     mientras crecen.
                 </p>
             </header>
-            <ul>
-                
-                <li>
-                    <img>
-                    <h3>Publicación</h3>
-                    <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+            <ul class="space-y-8">
+                <li class="relative pl-20">
+                    <img class="absolute left-0 top-0 h-14 w-14 rounded-full bg-accent p-4" src="assets/icons/rocket.svg" alt="" widht="56" height="56">
+                    <h3 class="text-2xl font-semibold">Publicación</h3>
+                    <p class="mt-2 text-muted">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
                 </li>
-                <li>
-                    <img>
-                    <h3>Analitica</h3>
-                    <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                <li class="relative pl-20">
+                    <img class="absolute left-0 top-0 h-14 w-14 rounded-full bg-accent p-4" src="assets/icons/chart-pie.svg" alt="" widht="56" height="56">
+                    <h3 class="text-2xl font-semibold">Analitica</h3>
+                    <p class="mt-2 text-muted">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
                 </li>
-                <li>
-                    <img>
-                    <h3>Acompañamiento</h3>
-                    <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                <li class="relative pl-20">
+                    <img class="absolute left-0 top-0 h-14 w-14 rounded-full bg-accent p-4" src="assets/icons/users.svg" alt="" widht="56" height="56">
+                    <h3 class="text-2xl font-semibold">Acompañamiento</h3>
+                    <p class="mt-2 text-muted">Un auditor asignado resuelve tus dudas y revisa contigo cada
                         hallazgo.
                     </p>
                 </li>
