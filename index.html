@@ -19,7 +19,7 @@
                         accent: '#D6F98A',
                         muted: '#8A93A6',
                         'on-accent': '#0D121C',
-                        error :  '#FF6B6B'
+                        error :  '#FF6B6B',
                     },
                     fontFamily:{
                         sans: ['Inter', 'sans-serif']
@@ -35,9 +35,9 @@
         };
     </script>
 </head>
-<body class="bg-bg bg-flow bg-no-repeat font-sans text-white">
+<body class="bg-bg bg-glow bg-no-repeat font-sans text-white">
     <a class="sr-only focus:not-sr-only" href="#main">Saltar al contenido principal</a>
-    <header id="home" class="flex flex wrap items-center justify-between px-gutter py-4">
+    <header id="home" class="flex flex-wrap items-center justify-between px-gutter py-4">
         <a class="text-3xl font-bold text-accent" href="#home"> Valhalla</a>
         <input id="nav-toggle" class="peer sr-only" type="checkbox" aria-label="Abrir o cerrar el menu">
         <label for="nav-toggle" class="cursor-pointer rounded-full bg-surface px-4 py-2 text-xl peer-focus-visible:ring-2 peer-focus-visible:ring-accent md:hidden">☰</label>
@@ -54,13 +54,13 @@
     </header>
 
     <main id="main">
-        <section class="px-gutter pb-24 pt-16 text-center md:pb-36 md:pt-28" aria-labelledbdy="hero-title">
-            <h1 id="hero-title" class="mx.auto max-w-4xl text-4xxl font-bold leading-tight sm:text-5xl lg-text-7xl"><span class="block text-accent">Soluciones inteligentes para hacer crecer</span>tu negocio en linea.</h1>
+        <section class="px-gutter pb-24 pt-16 text-center md:pb-36 md:pt-28" aria-labelledby="hero-title">
+            <h1 id="hero-title" class="mx-auto max-w-4xl text-4xl font-bold leading-tight sm:text-5xl lg:text-7xl"><span class="block text-accent">Soluciones inteligentes para hacer crecer</span>tu negocio en linea.</h1>
             <p class="mx-auto mt-6 max-w-xl text-muted sm:text-lg">Auditamos tu codigo, detectamos riesgos antes de que lleguen a produccion y te ayudamos a lanzar software confibale</p>
             <form class="relative mx-auto mt-10 flex max-w-md flex-col gap-3 sm:block" aria-label="Suscripcion con tu correo">
                 <label class="sr-only" for="hero-email">Correo Electronico</label>
                 <input id="hero-email" class="h-14 w-full rounded-full border border-accent bg-transparent px-6 placeholder:text-muted invalid:border-error placeholder-shown:!border-accent sm:pr-40" type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
-                <button class="h-14 rounded-full bg-accent px-6 font-semibold text-on-accent hover:bg-white sm:absolute sm:right-0 sm:top" type="submit">
+                <button class="h-14 rounded-full bg-accent px-6 font-semibold text-on-accent hover:bg-white sm:absolute sm:right-0 sm:top-0" type="submit">
                     Suscribirme
                 </button>
             </form>
@@ -79,7 +79,7 @@
             <img class="aspect-square w-full rounded-3xl object-cover" src="assets/img/about-developer.jpg" alt="Imagen de desarrollo" width="900" height="840" loading="lazy">
         </section>
 
-        <section id="services" class="grid gap-12 px-gutter py-20 md:grid.cols-2 md:py-28" aria-labelledby="services-title">
+        <section id="services" class="grid gap-12 px-gutter py-20 md:grid-cols-2 md:py-28" aria-labelledby="services-title">
             <header>
                 <p class="inline-block rounded-full bg-surface px-4 py-1 text-xs text-accent">Como funciona</p>
                 <h2 id="services-title" class="mt-4 text-3xl font-semibold leading-tight lg:text-5xl">Acompañamos a equipos en toda Latinoamérica</h2>
@@ -108,136 +108,136 @@
             </ul>
         </section>
         
-        <section id="faq">
-            <h2>Preguntas Frecuentes</h2>
-            <ul>
+        <section id="faq" class="grid gap-16 px-gutter py-20 md:grid-cols-2 md:py-28" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="sr-only">Preguntas Frecuentes</h2>
+            <ul class="divide-y divide-white/10 border-y border-white/10">
                 <li>
                     <details>
-                        <summary>¿Cómo me registro en el servicio?</summary>
-                        <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                        <summary class="cursor-pointer py-7 font-medium marker:text-accent hover:text-accent">¿Cómo me registro en el servicio?</summary>
+                        <p class="pb-7 text-muted">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
                     </details>
                 </li>
                 <li>
                     <details>
-                        <summary>¿Qué debo preparar antes de empezar? </summary>
-                        <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                        <summary class="cursor-pointer py-7 font-medium marker:text-accent hover:text-accent">¿Qué debo preparar antes de empezar? </summary>
+                        <p class="pb-7 text-muted">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
                     </details>
                 </li>
                 <li>
                     <details>
-                        <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-                        <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+                        <summary class="cursor-pointer py-7 font-medium marker:text-accent hover:text-accent">¿Mi empresa necesita un equipo técnico propio?</summary>
+                        <p class="pb-7 text-muted">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
                     </details>
                 </li>
             </ul>
-            <aside>
-                <h2>¿Cómo podemos ayudarte?</h2>
-                <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
-                <form>
-                    <label>Correo Elecotrónico</label>
-                    <input>
-                    <button>
+            <aside aria-labelledby="newsletter-title">
+                <h2 id="newsletter-title" class="text-3xl font-semibold lg:text-4xl">¿Cómo podemos ayudarte?</h2>
+                <p class="mt-4 max-w-sm text-muted">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+                <form class="relative mt-8 flex max-w-md flex-col gap-3 sm:block" aria-labelledby="newsletter-title">
+                    <label class="sr-only" for="newsletter-email">Correo Electrónico</label>
+                    <input id="newsletter-email" class="h-14 w-full rounded-full border border-accent bg-transparent px-6 placeholder:text-muted invalid:border-error placeholder-shown:!border-accent sm:pr-40" type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+                    <button class="h-14 rounded-full bg-accent px-6 font-semibold text-on-accent hover:bg-white sm:absolute sm:right-0 sm:top-0" type="submit">
                         Suscribirme
                     </button>
                 </form>
             </aside>
         </section>
 
-        <section id="testimonials">
+        <section id="testimonials" class="flex flex-wrap items-end justify-between gap-6 px-gutter py-20 md:py-28" aria-labelledby="testimonials-title">
             <header>
-                <p>Testimonios</p>
-                <h2>Lo que dicen nuestros clientes</h2>
+                <p class="inline-block rounded-full bg-surface px-4 py-1 text-xs text-accent">Testimonios</p>
+                <h2 id="testimonials-title" class="mt-4 text-3xl font-semibold leading-tight lg:text-5xl">Lo que dicen nuestros clientes</h2>
             </header>
-            <nav>
-                <a></a>
-                <a></a>
-                <a></a>
+            <nav class="flex gap-3" aria-label="Elegir testimonio">
+                <a class="grid h-14 w-14 place-items-center rounded-full bg-surface font-semibold hover:bg-accent hover:text-on-accent" href="#testimonial-1"><span class="sr-only">Ver testimonio</span>1</a>
+                <a class="grid h-14 w-14 place-items-center rounded-full bg-surface font-semibold hover:bg-accent hover:text-on-accent" href="#testimonial-2"><span class="sr-only">Ver testimonio</span>2</a>
+                <a class="grid h-14 w-14 place-items-center rounded-full bg-surface font-semibold hover:bg-accent hover:text-on-accent" href="#testimonial-3"><span class="sr-only">Ver testimonio</span>3</a>
             </nav>
-            <ul>
-                <li id="testimonial-1">
+            <ul class="mt-6 flex w-full snap-x snap-mandatory gap-5 overflow-x-auto pb-4" tabindex="0" aria-label="Testimonio de clientes">
+                <li id="testimonial-1" class="w-10/12 max-w-md shrink-0 snap-start scroll-mt-40 rounded-3xl bg-surface p-8 target:bg-accent target:text-on-accent">
                     <figure>
-                        <figcaption>
-                            <img>
-                            <p><span>Amelia Ortiz</span><span>Gerente general</span></p>
+                        <figcaption class="flex items-center gap-4">
+                            <img class="h-16 w-16 rounded-full" src="assets/img/avatar-amelia.jpg" alt="" widht="160" height="160" loading="lazy">
+                            <p><span class="block text-xl font-medium">Amelia Ortiz</span><span class="opacity-70">Gerente general</span></p>
                         </figcaption>
-                        <blockquote>
+                        <blockquote class="mt-6 leading-relaxed opacity-80">
                             <p>"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
                         </blockquote>
                     </figure>
                 </li>
-                <li id="testimonial-2">
+                <li id="testimonial-2" class="w-10/12 max-w-md shrink-0 snap-start scroll-mt-40 rounded-3xl bg-surface p-8 target:bg-accent target:text-on-accent">
                     <figure>
                         <figcaption>
-                            <img>
-                            <p><span>Jacobo Restrepo</span><span>CTO</span></p>
+                            <img class="h-16 w-16 rounded-full" src="assets/img/avatar-jacobo.jpg" alt="" widht="160" height="160" loading="lazy">
+                            <p><span class="block text-xl font-medium">Jacobo Restrepo</span><span class="opacity-70">CTO</span></p>
                         </figcaption>
-                        <blockquote>
+                        <blockquote class="mt-6 leading-relaxed opacity-80">
                             <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes.Ahora auditamos cada trimestre."</p>
                         </blockquote>
                     </figure>
                 </li>
-                <li id="testimonial-3">
+                <li id="testimonial-3" class="w-10/12 max-w-md shrink-0 snap-start scroll-mt-40 rounded-3xl bg-surface p-8 target:bg-accent target:text-on-accent">
                     <figure>
                         <figcaption>
-                            <img>
-                            <p><span>Mariana Quintero</span><span> Líder de producto </span></p>
+                            <img class="h-16 w-16 rounded-full" src="assets/img/avatar-jacobo.jpg" alt="" widht="160" height="160" loading="lazy">
+                            <p><span class="block text-xl font-medium">Mariana Quintero</span><span class="opacity-70"> Líder de producto </span></p>
                         </figcaption>
-                        <blockquote>
+                        <blockquote class="mt-6 leading-relaxed opacity-80">
                             <p>"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."</p>
                         </blockquote>
                     </figure>
                 </li>
             </ul>
         </section>
-        <section id="pricing">
+        <section id="pricing" class="px-gutter py-20 md:py-28" aria-labelledby="pricing-title">
             <header>
-                <p>Precios</p>
-                <h2>Un plan para cada etapa de tu software</h2>
-                <p>Todos los precios están en dólares estadounidenses y se cobran por repositorio al mes.</p>
+                <p class="inline-block rounded-full bg-surface px-4 py-1 text-xs text-accent">Precios</p>
+                <h2 id="pricing-title" class="mt-4 max-w-2xl text-3xl font-semibold leading-tight lg:text-5xl">Un plan para cada etapa de tu software</h2>
+                <p class="mt-5 max-w-2xl text-muted">Todos los precios están en dólares estadounidenses y se cobran por repositorio al mes.</p>
             </header>
-            <ul>
-                <li>
-                    <h3>Básico</h3>
-                    <p>40 USD</p>
-                    <ul>
-                        <li></li>
-                        <li></li>
-                        <li></li>
+            <ul class="mt-12 grid gap-6 md:grid-cols-3">
+                <li class="flex flex-col rounded-3xl bg-surface p-8">
+                    <h3 class="text-xl font-semibold">Básico</h3>
+                    <p class="mt-6"><span class="text-5xl font-bold">40 USD</span><span class="block text-sm text-muted">por repositorio al mes</span></p>
+                    <ul class="my-8 space-y-4 text-muted">
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Una auditoría completa al mes</li>
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Reporte de hallazgos con prioridades</li>
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Soporte por correo</li>
                     </ul>
-                    <a>Elegir Básico</a>
+                    <a class="mt-auto rounded-full bg-accent px-6 py-3 text-center font-semibold text-on-accent hover:bg-white" href="#faq">Elegir Básico</a>
                 </li>
-                <li>
-                    <h3>Pro</h3>
-                    <p>70 USD</p>
+                <li class="relative flex flex-col rounded-3xl bg-accent p-8 text-on-accent md:-translate-y-4">
+                    <h3 class="text-xl font-semibold">Pro</h3>
+                    <p class="mt-6"><span class="text-5xl font-bold">70 USD</span><span class="block text-sm text-muted">por repositorio al mes</span></p>
                     <ul>
-                        <li></li>
-                        <li></li>
-                        <li></li>
+                         <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Auditoria antes de cada version</li>
+                         <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Analisis de seguridad automatizados</li>
+                         <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Auditor asignado a tu equipo</li>
                     </ul>
-                    <a>Elegir Pro</a>
+                    <a class="mt-auto rounded-full bg-accent px-6  py-3 text-center font-semibold text-on-accent hover:bg-surface" href="#faq">Elegir Pro</a>
                 </li>
-                <li>
-                    <h3>Empresa</h3>
-                    <p>110 USD</p>
+                <li class="flex flex-col rounded-3xl bg-surface p-8">
+                    <h3 class="text-xl font-semibold">Empresa</h3>
+                    <p class="mt-6"><span class="text-5xl font-bold">110 USD</span><span class="block text-sm text-muted">por repositorio al mes</span></p>
                     <ul>
-                        <li></li>
-                        <li></li>
-                        <li></li>
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Revision continua de cada cambio</li>
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Equipo de auditores dedicado</li>
+                        <li class="flex gap-3"><img class="h-5 w-5 shrink-0" src="assets/icons/check.svg"alt="" width="20" height="20">Soporte prioritario</li>
                     </ul>
-                    <a>Elegir Empresa</a>
+                   <a class="mt-auto rounded-full bg-accent px-6 py-3 text-center font-semibold text-on-accent hover:bg-white" href="#faq">Elegir Empresa</a>
                 </li>
             </ul>
         </section>
     </main>
 
-    <footer>
+    <footer class="flex flex-col gap-5 bg-footer px-gutter py-8 text-sm md:flex-row md:items-center md:justify-between">
         <p>© 2026 Valhalla. Todos los derechos reservados.</p>
-        <nav>
-            <ul>
-                <li><a>Nosotros</a></li>
-                <li><a>Servicios</a></li>
-                <li><a>Testomonios</a></li>
-                <li><a>Volver arriba</a></li>
+        <nav aria-label="Enlaces de pie de pagina">
+            <ul class="flex flex-wrap gap-6">
+                <li><a class="hover:text-accent" href="#about">Nosotros</a></li>
+                <li><a class="hover:text-accent" href="#services">Servicios</a></li>
+                <li><a class="hover:text-accent" href="#testimonials">Testimonios</a></li>
+                <li><a class="hover:text-accent" href="#home">Volver arriba<span aria-hidden="true"> ↑</span></a></li>
             </ul>
         </nav>
     </footer>
